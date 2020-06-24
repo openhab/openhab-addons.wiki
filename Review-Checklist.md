@@ -19,3 +19,4 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. handler.initialize() to return fast and set a valid/correct Thing status
 1. use of lambdas for runnables
 1. handle REFRESH commands
+1. All conversions of byte[] to String or vice versa should have the Charset specified as well.
