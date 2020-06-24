@@ -6,7 +6,7 @@ This should be a living document, so every maintainer/reviewer is free to add st
 
 ## Checklist
 
-1. proper bundle name in pom.xml ("openHAB Add-ons :: Bundles :: BTicino ... Binding")
+1. proper bundle name in pom.xml ("openHAB Add-ons :: Bundles :: ... Binding")
 1. include new bundles in build (main pom.xml) and karaf feature (in src/main/feature of the bundle)
 1. NOTICE: EPLv2 license with NOTICE file
 1. NOTICE: all dependencies must be listed in NOTICE file
