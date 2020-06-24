@@ -19,7 +19,7 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. handler.initialize() to return fast and set a valid/correct Thing status
 1. use of lambdas for runnables
 1. handle REFRESH commands
-1. All conversions of byte[] to String or vice versa should have the Charset specified as well.
+1. All conversions of byte[] to String or vice versa should have the Charset specified as well. This includes converting a Input/OuputStream to a Reader/Writer.
 1. Sockets and Input/OutputStreams should be used in try-with-resources statements if possible.
 1. Make sure that `@NonNullByDefault` added to every class with the exception of classes with a DTO suffix or in a dto package.
 1. Duplicate code should be refactored where possible.
