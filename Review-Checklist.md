@@ -24,3 +24,21 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. Make sure that `@NonNullByDefault` added to every class with the exception of classes with a DTO suffix or in a dto package.
 1. Duplicate code should be refactored where possible.
 1. In ThingHandler implementations, all asynchronous futures created during `initialize` should be cleaned up in `dispose`.
+1. Thing config parameters: Specify units where applicable (e.g. `unit="s"` for seconds)
+1. Thing config parameters: Add min/max value where applicable
+1. Thing config parameters: Add `context` tag where applicable (e.g. `<context>network-address</context>`)
+1. Channels declaration: Use Units of Measure (e.g. `Number:Temperature`)
+1. Non-static fields and variables: Use camel case (i.e. no underscores or prefixes in names)
+1. Use primitive over complex types (e.g. `int` vs. `Integer`)
+1. Log stack traces only on severe errors (e.g. detection of a bug)
+1. Don't log if a Thing goes offline due to an error. The text passed to `updateStatus()` is logged by the framework.
+1. Use checked exceptions: Extend custom exceptions from `Exception`
+1. Don't throw `RuntimeException` on expected errors
+1. Cache result of `getConfigAs()` and `getConfiguration()`
+1. When creating a thread, declare it as daemon: `Thread.setDaemon(true)`
+1. Name createad threads with `Thread.setName()` or via `Thread`'s constructor
+1. Specify representation property in discovery results
+1. Cancelling a task (`Future`): There's no need to check if it have been cancelled already
+1. Any compiler warning that can't be avoided should be annotated with `@SuppressWarnings`
+1. Check checkstyle warnings in `target/code-analysis/report.html`
+1. Check formatting issues with `mvn spotless:check -Dspotless.check.skip=false`
