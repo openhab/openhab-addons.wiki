@@ -45,3 +45,4 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. Any compiler warning that can't be avoided should be annotated with `@SuppressWarnings`
 1. Check checkstyle warnings in `target/code-analysis/report.html`
 1. Check formatting issues with `mvn spotless:check -Dspotless.check.skip=false`
+1. JavaDoc can be checked with: `mvn javadoc:javadoc`. 
