@@ -14,6 +14,7 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. README: new line after every sentence
 1. README: section headers should be capitalized ("Thing Configuration", not "Thing configuration")
 1. README: mention all thing type ids, channel ids, configuration parameter keys in the appropriate section
+1. Check copyright year in source file header. It can be auto corrected with `mvn -lp :<binding artifactid> license:format` in the root of the openhab-addons project.
 1. Thing/Channel labels should be short (<25 chars, max 2-3 words) and capitalized
 1. conservative use of log levels (mainly debug, unless bugs to report or misconfiguration other than on things)
 1. handler.initialize() to return fast and set a valid/correct Thing status
