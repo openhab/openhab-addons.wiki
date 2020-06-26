@@ -34,9 +34,11 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. Don't log if a Thing goes offline due to an error. The text passed to `updateStatus()` is logged by the framework.
 1. Use checked exceptions: Extend custom exceptions from `Exception`
 1. Don't throw `RuntimeException` on expected errors
+1. Don't catch `Exception` unless an external method throws this exception. To handle unexpected expections catch `RuntimeException`. This can be helpful in repeated scheduled jobs to avoid stopping a refresh task due to temporary failure. 
 1. Cache result of `getConfigAs()` and `getConfiguration()`
 1. When creating a thread, declare it as daemon: `Thread.setDaemon(true)`
 1. Name createad threads with `Thread.setName()` or via `Thread`'s constructor
+1. Using synchronized on methods in a Handler should be looked at in detail because the parent class uses synchronized already on for example update of status, and this can result in dead locks.
 1. Specify representation property in discovery results
 1. Cancelling a task (`Future`): There's no need to check if it have been cancelled already
 1. Any compiler warning that can't be avoided should be annotated with `@SuppressWarnings`
