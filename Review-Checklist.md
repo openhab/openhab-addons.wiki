@@ -46,3 +46,5 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. Check checkstyle warnings in `target/code-analysis/report.html`
 1. Check formatting issues with `mvn spotless:check -Dspotless.check.skip=false`
 1. JavaDoc can be checked with: `mvn javadoc:javadoc`. 
+1. Any code that catches an `IOException` should also have a special catch for `InterruptedIOException`
+1. Anytime an `InterruptedException` or an `InterruptedIOException` is caught, the code must return from the current method as soon as possible unless code is running in a binding managed thread, in which case you your best judgement.
