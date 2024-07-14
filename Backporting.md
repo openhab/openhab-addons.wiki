@@ -10,3 +10,5 @@ git pull
 git cherry-pick <commit hash>
 git push --set-upstream origin
 ```
+
+Please also add the label ```patch``` to corresponding PR. It indicates that the PR has been backported.
