@@ -5,7 +5,7 @@ It will be included in the next patch release.
 ```
 git clone https://github.com/openhab/openhab-addons.git
 cd openhab-addons
-git checkout 4.2.x
+git checkout 4.3.x
 git pull
 git cherry-pick <commit hash>
 git push --set-upstream origin
