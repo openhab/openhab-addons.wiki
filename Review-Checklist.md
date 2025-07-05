@@ -17,6 +17,7 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. i18n: only original language should be provided, translations should be managed in Crowdin.
 1. Check copyright year in source file header. It can be auto corrected with `mvn -lp :<binding artifactid> license:format` in the root of the openhab-addons project.
 1. Thing/Channel labels should be short (<25 chars, max 2-3 words) and capitalized
+1. Thing and Channel's should [have semantic tags](https://next.openhab.org/docs/developer/bindings/thing-xml.html#tagging-conventions-for-commonly-confused-use-cases) where possible
 1. conservative use of log levels (mainly debug, unless bugs to report or misconfiguration other than on things)
 1. handler.initialize() to return fast and set a valid/correct Thing status
 1. use of lambdas for runnables
