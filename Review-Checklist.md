@@ -35,6 +35,7 @@ This should be a living document, so every maintainer/reviewer is free to add st
 1. Use primitive over complex types (e.g. `int` vs. `Integer`)
 1. Log stack traces only on severe errors (e.g. detection of a bug)
 1. Don't log if a Thing goes offline due to an error. The text passed to `updateStatus()` is logged by the framework.
+1. When calling `updateStatus()` with the description parameter, use a custom i18n key to allow translations.
 1. Use checked exceptions: Extend custom exceptions from `Exception`
 1. Don't throw `RuntimeException` on expected errors
 1. Don't catch `Exception` unless an external method throws this exception. To handle unexpected expections catch `RuntimeException`. This can be helpful in repeated scheduled jobs to avoid stopping a refresh task due to temporary failure. 
